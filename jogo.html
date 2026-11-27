@@ -146,7 +146,7 @@ function atualizar() {
     if (teclas['ArrowRight']) jogador.x += 5;
 
     // Curvas dinâmicas
-    if (Math.random() < 0.01) {
+    if (Math.random() <0.01) {
         curvaAlvo = (Math.random() * 120) - 60;
     }
     curvaAtual += (curvaAlvo - curvaAtual) * 0.02;
@@ -155,7 +155,7 @@ function atualizar() {
     // Limites da pista na base
     const limiteEsquerdo = 45;
     const limiteDireito = canvas.width - 45 - jogador.largura;
-    if (jogador.x < limiteEsquerdo) jogador.x = limiteEsquerdo;
+    if (jogador.x limiteEsquerdo) jogador.x = limiteEsquerdo;
     if (jogador.x > limiteDireito) jogador.x = limiteDireito;
 
     // Atualizar Inimigos
@@ -181,11 +181,11 @@ function atualizar() {
         inimigo.telaH = alturaCarro;
 
         // Colisão
-        if (inimigo.z > 0.82 && inimigo.z < 0.96) {
+        if (inimigo.z > 0.82 && inimigo.z 0.96) {
             if (
-                jogador.x < inimigo.telaX + inimigo.telaW &&
+                jogador.x <inimigo.telaX + inimigo.telaW &&
                 jogador.x + jogador.largura > inimigo.telaX &&
-                jogador.y < inimigo.telaY + inimigo.telaH &&
+                jogador.y <inimigo.telaY + inimigo.telaH &&
                 jogador.y + jogador.altura > inimigo.telaY
             ) {
                 estadoJogo = 'GAMEOVER';
